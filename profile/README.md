@@ -10,7 +10,7 @@ Our software repositories are private. We updated three of the four in 2026, inc
 
 <picture>
   <source media="(max-width: 640px)" srcset="./assets/activity-mobile.svg">
-  <img src="./assets/activity.svg" alt="4 private repositories, 24 commits, 16 active days and 8 active months. Quarterly commits from Q3 2025 through December 28, 2026 were 3, 13, 5, 1, 0 and 2. Code by file size was JavaScript 33.5%, CSS 32.4%, HTML 30.8%, Python 3.3%." width="1200">
+  <img src="./assets/activity.svg" alt="4 private repositories, 24 commits, 16 active days and 8 active months. Quarterly commits from Q3 2025 through December 29, 2026 were 3, 13, 5, 1, 0 and 2. Code by file size was JavaScript 33.5%, CSS 32.4%, HTML 30.8%, Python 3.3%." width="1200">
 </picture>
 
 <sub>We count unique commits on default branches using Central time. Code mix shows each language’s share of distinct source files by byte size, excluding vendor and minified files.</sub>
@@ -26,3 +26,5 @@ Our [business planner](https://ledgerandflow.com/#consultation) uses monthly sal
 The planner runs in your browser. No account or file upload is required.
 
 [Discuss a project with Ledger & Flow](https://ledgerandflow.com/#contact)
+
+<!-- org-activity:v1 f5609c3fc8bf86d5feebd2be e9c3d76fa5f8031bbf81f3c1 -->
